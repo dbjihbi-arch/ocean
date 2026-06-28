@@ -6,7 +6,7 @@ function MyWork() {
   return (
     <section id="my work">
       
-          <p data-aos="fade-up" className="text-center text-propele mt-30 pt-25">Skills</p>
+          <p data-aos="fade-up" className="text-center text-propele mt-30 pt-25">projects</p>
           <h1 data-aos="fade-up" className="text-center text-propeleOpacity text-3xl mb-10">My Recent Work</h1>
         <div className="max-w-90 grid grid-cols-1 gap-y-10 md:grid-cols-2 md:max-w-200 lg:grid-cols-3 lg:max-w-280 gap-1  mx-auto">
 
