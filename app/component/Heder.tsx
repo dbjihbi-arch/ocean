@@ -10,7 +10,7 @@ return (
         <div className="py-2 max-w-300 mx-auto flex items-cente justify-between md:justify-between">
 
         <img src="/logo.png" width={200}/>
-        <nav className="hidden md:flex gap-3 items-center justify-between capitalize">
+        <nav className="hidden md:flex gap-3 lg:gap-6 items-center justify-between capitalize">
             
             {navLink.map((link,index)=>(
                 
@@ -22,7 +22,7 @@ return (
 
         </nav>
         <div className="flex items-center">
-                <Link href="#" className=" hidden sm:flex ml-20% px-4 py-1 text-propeleOpacity md:px-7 md:py-2 rounded-2xl mr-4 border-2 border-propele flex items-center">عربي <IoIosArrowBack  /></Link>
+                {/* <Link href="#" className=" hidden sm:flex ml-20% px-4 py-1 text-propeleOpacity md:px-7 md:py-2 rounded-2xl mr-4 border-2 border-propele flex items-center">عربي <IoIosArrowBack  /></Link> */}
             <Mobilenav/>
         </div>
         </div>

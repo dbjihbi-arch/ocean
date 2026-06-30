@@ -17,7 +17,7 @@ function Footer() {
         
         <footer className="border-t-[2px] border-borderCard mt-7">
         <div className=" py-3 max-w-90 md:max-w-175 lg:max-w-240  mx-auto md:flex md:justify-between">
-            <p className="text-propeleOpacity text-center md:text-start">2026 <span className="text-propele">Ibrahim</span>All rights reserved.</p>
+            <p className="text-propeleOpacity text-center md:text-start">©2026 <span className="text-propele">Ibrahim</span>All rights reserved.</p>
             <p className=" hidden md:flex text-propeleOpacity">Built with <span className="text-propele">Next.js, TypeScript & Tailwind Css</span></p>
         </div>
         </footer>

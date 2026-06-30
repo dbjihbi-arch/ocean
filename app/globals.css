@@ -15,6 +15,7 @@
   --color-borderCard: var(--borderCard);
   --color-propele: var(--propele);
   --color-propeleOpacity: var(--propeleOpacity);
+  --color-gridi: var(--gridi);
 }
 
 :root {
@@ -25,6 +26,7 @@
     --borderCard: #231c3d;
     --propele: #8a2be2;
     --propeleOpacity: #e0dbec;
+    --gridi: #1c0630;
   }
   
   

@@ -21,7 +21,7 @@ function Contact() {
         <div className="grid grid-cols-1 px-2 sm:px-0 lg:gap-8 lg:grid-cols-2">
 
             <div className="">
-                <div  data-aos="flip-up" className="flex mb-3 rounded-[7px] gap-2 bg-backgroundCard p-3 ">
+                <div id="ema" data-aos="flip-up" className="flex mb-3 rounded-[7px] gap-2 bg-backgroundCard p-3 ">
                     <div className="text-3xl text-propele">
                     <MdOutlineMail />
                     </div>

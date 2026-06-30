@@ -9,7 +9,7 @@ function LetsWork() {
             <div  data-aos="fade-up"
      data-aos-duration="3000">
             <h2  className=" text-textParagraph mb-10">Do you have an idea or project that you want to turn into reality? i am hero to help</h2>
-            <a  href="#" className=" bg-gradient-to-l from-propeleOpacity to-propele px-5 py-3 md:px-7 md:py-4 rounded-full  transition-all text-propeleOpacity">Email me</a>
+            <a  href="#ema" className=" bg-gradient-to-l from-gridi to-propele px-5 py-3 md:px-7 md:py-4 rounded-full  transition-all text-propeleOpacity">Email me</a>
             </div>
         </div>
     </section>

@@ -14,7 +14,10 @@ return (
                 in core web technologies and a deep focus on
                 modern frameworks, I specialize in turning complex 
                 ideas into clean, maintainable code.</p>
-            <a href="#" className="bg-propele text-propeleOpacity px-5 py-3 rounded-[10px] hover:bg-propeleOpacity hover:text-propele transition-all">Download CV</a>
+            <a href="/cv" target="_blank" rel="noopecer noreferrer" className="bg-propele 
+            text-propeleOpacity px-5 py-3 rounded-[10px]
+            hover:bg-propeleOpacity
+            hover:text-propele transition-all">Download CV</a>
 
             <div>
 
@@ -29,7 +32,7 @@ return (
 
 
                 <div data-aos="fade-down-left" className="bg-background lg:mb-10 mt-10 h-25 border-[1px] border-borderCard rounded-2xl">
-                    <h1 className=" text-4xl  bg-clip-text pt-3 text-transparent bg-gradient-to-t from-propeleOpacity to-propele text-center">8+</h1>
+                    <h1 className=" text-4xl  bg-clip-text pt-3 text-transparent bg-gradient-to-t from-propeleOpacity to-propele text-center">6+</h1>
                     <p className=" text-textParagraph text-center">Project Completed </p>
                 </div>
 
